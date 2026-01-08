@@ -22,3 +22,4 @@ Update 21: 24180
 Update 22: 31800
 Update 23: 9778
 Update 24: 16066
+Update 25: 28504
