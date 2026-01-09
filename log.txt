@@ -39,3 +39,4 @@ Update 38: 28053
 Update 39: 25886
 Update 40: 17258
 Update 41: 26622
+Update 42: 5729
