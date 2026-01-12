@@ -26,3 +26,4 @@ Update 25: 28504
 Update 26: 11180
 Update 27: 32587
 Update 28: 8174
+Update 29: 10932
