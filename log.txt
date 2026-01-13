@@ -41,3 +41,4 @@ Update 40: 17258
 Update 41: 26622
 Update 42: 5729
 Update 43: 11823
+Update 44: 7464
