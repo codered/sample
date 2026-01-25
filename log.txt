@@ -5,3 +5,4 @@ Update 4: 17420
 Update 5: 26983
 Update 6: 20258
 Update 7: 15365
+Update 8: 28771
