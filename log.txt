@@ -45,3 +45,4 @@ Update 44: 7464
 Update 45: 12280
 Update 46: 20018
 Update 47: 15566
+Update 48: 13068
