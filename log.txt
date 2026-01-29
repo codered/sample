@@ -29,3 +29,4 @@ Update 28: 8174
 Update 29: 10932
 Update 30: 12541
 Update 31: 1635
+Update 32: 27454
