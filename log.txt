@@ -20,3 +20,4 @@ Update 19: 26150
 Update 20: 3929
 Update 21: 24180
 Update 22: 31800
+Update 23: 9778
