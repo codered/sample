@@ -9,3 +9,4 @@ Update 8: 28771
 Update 9: 28257
 Update 10: 25701
 Update 11: 26106
+Update 12: 13052
